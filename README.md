@@ -6,8 +6,8 @@ I build web, desktop and robotics software: **Rust (Axum, Actix-web)** and **Nes
 
 I plan architecture and specs with Claude and ChatGPT, implement with Claude Code and Codex, and review every line of generated code before it ships.
 
-🔭 **Building:** a local-first desktop messaging app with Rust and Tauri 2
-🌱 **Learning:** LLM application development: tool calling, AI agents, model APIs
+🔭 **Building:** a local-first desktop messaging app with Rust and Tauri 2\
+🌱 **Learning:** LLM application development: tool calling, AI agents, model APIs\
 🤝 **Open to:** full-stack and backend roles
 
 ## 🛠️ Tech Stack
